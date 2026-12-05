@@ -1053,12 +1053,12 @@ paths:
       - Tax Calculations
       summary: Retrieve a Self Assessment Tax Calculation
       description: "This endpoint allows the developer to retrieve all the tax calculation\
-        \ data \nfor a given National Insurance number and Calculation ID.\n\nNote:\
+        \ data \nfor a given National Insurance number and Calculation ID.\n\n**Note:**\
         \ if the calculation has been triggered recently and has not yet completed,\
-        \ this endpoint will return 404 Not Found.\n\n### Test data\nScenario simulations\
-        \ using `Gov-Test-Scenario` headers is only available in the sandbox environment.\n\
-        \n| Header Value (Gov-Test-Scenario)   | Scenario                        \
-        \                                                   |\n|------------------------------------|------------------------------------------------------------------------------------|\n\
+        \ this endpoint will return 404 Not Found.\n\n\n\n### Test data\nScenario\
+        \ simulations using `Gov-Test-Scenario` headers is only available in the sandbox\
+        \ environment.\n\n| Header Value (Gov-Test-Scenario)   | Scenario        \
+        \                                                                   |\n|------------------------------------|------------------------------------------------------------------------------------|\n\
         | N/A - DEFAULT                      | Simulates success response.       \
         \                                                 |\n| NOT_FOUND         \
         \                 | Simulates the scenario where no data is found.       \
