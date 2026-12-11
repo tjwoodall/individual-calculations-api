@@ -25188,6 +25188,16 @@ paths:
                                   \ This value must be between 0 and 99999999999.99\
                                   \ up to 2 decimal places."
                                 example: 160.99
+                              outstandingBusinessIncome:
+                                title: outstandingBusinessIncome
+                                multipleOf: 0.01
+                                maximum: 99999999999.99
+                                minimum: 0
+                                type: number
+                                description: Any other business income not included
+                                  in other fields. This value must be between 0 and
+                                  99999999999.99 up to 2 decimal places.
+                                example: 160.99
                               adjustedLoss:
                                 title: adjustedLoss
                                 multipleOf: 0.01
@@ -25208,16 +25218,6 @@ paths:
                                   sterling for the foreign property business. The
                                   value must be between 0 and 99999999999.99 up to
                                   2 decimal places.
-                                example: 160.99
-                              outstandingBusinessIncome:
-                                title: outstandingBusinessIncome
-                                multipleOf: 0.01
-                                maximum: 99999999999.99
-                                minimum: 0
-                                type: number
-                                description: Any other business income not included
-                                  in other fields. This value must be between 0 and
-                                  99999999999.99 up to 2 decimal places.
                                 example: 160.99
                             additionalProperties: false
                         employmentAndPensionsIncome:
@@ -52886,6 +52886,16 @@ components:
                       \ making any further tax adjustments. This value must be between\
                       \ 0 and 99999999999.99 up to 2 decimal places."
                     example: 160.99
+                  outstandingBusinessIncome:
+                    title: outstandingBusinessIncome
+                    multipleOf: 0.01
+                    maximum: 99999999999.99
+                    minimum: 0
+                    type: number
+                    description: Any other business income not included in other fields.
+                      This value must be between 0 and 99999999999.99 up to 2 decimal
+                      places.
+                    example: 160.99
                   adjustedLoss:
                     title: adjustedLoss
                     multipleOf: 0.01
@@ -52905,16 +52915,6 @@ components:
                     description: The amount of foreign tax paid in pounds sterling
                       for the foreign property business. The value must be between
                       0 and 99999999999.99 up to 2 decimal places.
-                    example: 160.99
-                  outstandingBusinessIncome:
-                    title: outstandingBusinessIncome
-                    multipleOf: 0.01
-                    maximum: 99999999999.99
-                    minimum: 0
-                    type: number
-                    description: Any other business income not included in other fields.
-                      This value must be between 0 and 99999999999.99 up to 2 decimal
-                      places.
                     example: 160.99
                 additionalProperties: false
             employmentAndPensionsIncome:
@@ -82043,6 +82043,16 @@ components:
                   \ any further tax adjustments. This value must be between 0 and\
                   \ 99999999999.99 up to 2 decimal places."
                 example: 160.99
+              outstandingBusinessIncome:
+                title: outstandingBusinessIncome
+                multipleOf: 0.01
+                maximum: 99999999999.99
+                minimum: 0
+                type: number
+                description: Any other business income not included in other fields.
+                  This value must be between 0 and 99999999999.99 up to 2 decimal
+                  places.
+                example: 160.99
               adjustedLoss:
                 title: adjustedLoss
                 multipleOf: 0.01
@@ -82062,16 +82072,6 @@ components:
                 description: The amount of foreign tax paid in pounds sterling for
                   the foreign property business. The value must be between 0 and 99999999999.99
                   up to 2 decimal places.
-                example: 160.99
-              outstandingBusinessIncome:
-                title: outstandingBusinessIncome
-                multipleOf: 0.01
-                maximum: 99999999999.99
-                minimum: 0
-                type: number
-                description: Any other business income not included in other fields.
-                  This value must be between 0 and 99999999999.99 up to 2 decimal
-                  places.
                 example: 160.99
             additionalProperties: false
         employmentAndPensionsIncome:
@@ -112233,6 +112233,15 @@ components:
               \ tax adjustments. This value must be between 0 and 99999999999.99 up\
               \ to 2 decimal places."
             example: 160.99
+          outstandingBusinessIncome:
+            title: outstandingBusinessIncome
+            multipleOf: 0.01
+            maximum: 99999999999.99
+            minimum: 0
+            type: number
+            description: Any other business income not included in other fields. This
+              value must be between 0 and 99999999999.99 up to 2 decimal places.
+            example: 160.99
           adjustedLoss:
             title: adjustedLoss
             multipleOf: 0.01
@@ -112251,15 +112260,6 @@ components:
             description: The amount of foreign tax paid in pounds sterling for the
               foreign property business. The value must be between 0 and 99999999999.99
               up to 2 decimal places.
-            example: 160.99
-          outstandingBusinessIncome:
-            title: outstandingBusinessIncome
-            multipleOf: 0.01
-            maximum: 99999999999.99
-            minimum: 0
-            type: number
-            description: Any other business income not included in other fields. This
-              value must be between 0 and 99999999999.99 up to 2 decimal places.
             example: 160.99
         additionalProperties: false
     employmentAndPensionsIncome_3:
