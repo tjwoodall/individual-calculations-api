@@ -6,6 +6,8 @@ info:
   description: |
     Resources relating to generating, retrieving, and completing a final declaration for Self Assessment tax calculations.
     
+    
+    
     # Send fraud prevention data
     HMRC monitors transactions to help protect your customers' confidential data from criminals and fraudsters. 
     <div class="govuk-warning-text warning-icon-fix">
@@ -57,6 +59,7 @@ tags:
         - list self-assessment tax calculations for a given National Insurance number (NINO) and tax year
         - trigger a self-assessment tax calculation for a given tax year
         - retrieve all the tax calculation data for a given NINO and Calculation ID
+        
   - name: Final Declaration
     description: |
       **Final declaration was previously called crystallisation.**
@@ -79,6 +82,7 @@ paths:
     $ref: "./list.yaml"
   /individuals/calculations/{nino}/self-assessment/{taxYear}/{calculationId}:
     $ref: "./retrieve.yaml"
+  
   /individuals/calculations/{nino}/self-assessment/{taxYear}/{calculationId}/{calculationType}:
     $ref: "./submit_final_declaration.yaml"
   
