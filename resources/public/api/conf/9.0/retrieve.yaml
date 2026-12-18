@@ -1,7 +1,7 @@
 get:
   tags:
     - Tax Calculations
-  summary: "Retrieve a Self Assessment Tax Calculation [test only]"
+  summary: Retrieve a Self Assessment Tax Calculation
   description: |
     This endpoint allows the developer to retrieve all the tax calculation data 
     for a given National Insurance number and Calculation ID.
@@ -59,6 +59,8 @@ get:
               - $ref: ./schemas/retrieve/def3/retrieve_response.json
               - $ref: ./schemas/retrieve/def4/retrieve_response.json
               
+              - $ref: ./schemas/retrieve/def5/retrieve_response.json
+              
           examples:
             "Example response for TY 2023-24 and before":
               value:
@@ -70,10 +72,14 @@ get:
               value:
                 $ref: ./examples/retrieve/def3/retrieve_response.json
             
-            "Example response for TY 2026-27 onwards":
+            "Example response for TY 2026-27":
             
               value:
                 $ref: ./examples/retrieve/def4/retrieve_response.json
+            
+            "Example response for TY 2027-28 onwards":
+              value:
+                $ref: ./examples/retrieve/def5/retrieve_response.json
             
 
     400:

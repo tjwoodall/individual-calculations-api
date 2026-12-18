@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "Create or Amend Provisional Figures Information",
+  "description":  "Create or Amend Provisional Figures Information Request",
+  "type": "object",
+  "properties": {
+    "provisionalFiguresIndicator": {
+      "description": "Indicates whether provisional figures are included in the tax return. The value must be true.",
+      "type": "boolean",
+      "enum": [true]
+    },
+    "expectedDate": {
+      "description": "The expected date when the final figures will be available. This date must be in the future.\n\nMust conform to the format: `YYYY-MM-DD`",
+      "type": "string",
+      "format": "date",
+      "example": "2027-10-05"
+    },
+    "supplementaryInformation": {
+      "description": "Additional information describing the use of provisional figures. Must not be empty or contain only whitespace.",
+      "type": "string",
+      "pattern": "^[A-Za-z0-9 &'\"()*,\\-./@£]{1,4000}$",
+      "example": "Provisional figures used pending final confirmation."
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "provisionalFiguresIndicator"
+  ]
+}

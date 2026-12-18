@@ -42,6 +42,11 @@
       "$ref": "#/definitions/selfAssessmentUnderpaymentsDetail"
     }
    
+   ,
+    "debt": {
+      "$ref": "#/definitions/debt"
+    }
+   
   },
   "additionalProperties": false,
   "definitions": {

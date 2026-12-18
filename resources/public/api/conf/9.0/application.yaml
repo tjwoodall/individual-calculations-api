@@ -2,10 +2,13 @@ openapi: "3.0.3"
 
 info:
   version: "9.0"
-  title: "Individual Calculations (MTD) [test only]"
+  title: Individual Calculations (MTD)
   description: |
     Resources relating to generating, retrieving, and completing a final declaration for Self Assessment tax calculations.
     
+    
+    The following group of endpoints is stateful in the Sandbox:
+    * [Provisional Figures Information](#tag/Provisional-Figures-Information)
     
     
     # Send fraud prevention data
@@ -60,6 +63,8 @@ tags:
         - trigger a self-assessment tax calculation for a given tax year
         - retrieve all the tax calculation data for a given NINO and Calculation ID
         
+        - retrieve a summary of the tax liability for a given National Insurance number, tax year and calculation ID
+        
   - name: Final Declaration
     description: |
       **Final declaration was previously called crystallisation.**
@@ -73,6 +78,13 @@ tags:
       Here, the developer can:      
         - submit final declaration for a tax year
   
+  - name: Provisional Figures Information
+    description: |
+      Here a developer can:
+        - create or amend provisional figures information for a tax return
+        - retrieve provisional figures information for a tax return
+        - delete provisional figures information for a tax return
+  
 
 paths:
 
@@ -83,6 +95,12 @@ paths:
   /individuals/calculations/{nino}/self-assessment/{taxYear}/{calculationId}:
     $ref: "./retrieve.yaml"
   
+  /individuals/calculations/{nino}/self-assessment/{taxYear}/{calculationId}/tax-liability-summary:
+    $ref: "./tax_liability_summary_retrieve.yaml"
+  
   /individuals/calculations/{nino}/self-assessment/{taxYear}/{calculationId}/{calculationType}:
     $ref: "./submit_final_declaration.yaml"
+  
+  /individuals/calculations/{nino}/provisional-figures/{taxYear}:
+    $ref: "./provisional_figures_information.yaml"
   
