@@ -50,11 +50,9 @@ get:
               - $ref: ./schemas/tax_liability_summary_retrieve/def2/tax_liability_summary_retrieve_response.json
           examples:
             "Example response for TY 2026-27":
-              value:
-                $ref: ./examples/tax_liability_summary_retrieve/def1/tax_liability_summary_retrieve_response.json
+              externalValue: ./examples/tax_liability_summary_retrieve/def1/tax_liability_summary_retrieve_response.json
             "Example response for TY 2027-28 onwards":
-              value:
-                $ref: ./examples/tax_liability_summary_retrieve/def2/tax_liability_summary_retrieve_response.json
+              externalValue: ./examples/tax_liability_summary_retrieve/def2/tax_liability_summary_retrieve_response.json
 
     400:
       description: Bad request
